@@ -1,0 +1,11 @@
+#:schema ../plugin.schema.json
+id = "board"
+name = "Board"
+version = "0.1.0"
+contract = "1.15"
+description = "All your agent sessions by status: who needs you, who is working, who finished or errored."
+entry = "init.js"
+
+[[stores]]
+name = "order"
+scope = "global"
